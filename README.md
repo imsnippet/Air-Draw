@@ -1,6 +1,8 @@
 # ✋ Air Draw
 
-Air Draw is a gesture-based interactive doodler that lets you draw in the air using hand gestures. Powered by **MediaPipe** hand tracking and computer vision, it transforms your webcam feed into a creative canvas — no touch required.
+Air Draw is a gesture-based interactive doodler that lets you draw in the air using hand gestures. Powered by **MediaPipe** hand tracking and computer vision, it transforms your webcam feed into a creative canvas controlled entirely by your hands.
+
+**Tags:** #gesture-recognition #hand-tracking #mediapipe #computer-vision #javascript #html5 #canvas-api #web-audio-api #neon-effects #interactive-art #real-time-drawing #webcam-app #vite #es6 #responsive-design #particle-effects #glass-morphism
 
 ## 🌟 Features
 
